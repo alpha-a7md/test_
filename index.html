@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title data-i18n="meta.title">Khidmah — Digital Services for Creators & Businesses</title>
+
+  <!-- Fonts -->
+   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- English font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <!-- Arabic font -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Separate CSS file -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="lang-en">
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#hero" data-i18n="brand">Khidmah</a>
+
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#why" data-i18n="nav.why">Why</a>
+        <a href="#features" data-i18n="nav.features">Features</a>
+        <a href="#how" data-i18n="nav.how">How</a>
+        <a href="#who" data-i18n="nav.who">Who</a>
+        <a href="#testimonials" data-i18n="nav.testimonials">Testimonials</a>
+        <a href="#contact" class="btn btn-primary nav-cta" data-i18n="nav.start">Start Now</a>
+      </nav>
+
+      <!-- Language Switcher -->
+      <button id="lang-toggle" class="btn btn-ghost lang-btn" aria-label="Switch language">
+        <i class="fa-solid fa-globe"></i> <span>AR</span>
+      </button>
+
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main>
+    <section id="hero" class="section hero">
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <h1 class="hero-title" data-i18n="hero.title">Khidmah — Digital Services for Creators &amp; Businesses</h1>
+          <p class="hero-sub" data-i18n="hero.subtitle">Video Editing, Social Media Management, Design, and Marketing — all tailored to your level and your country.</p>
+
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary btn-lg pulse" data-i18n="hero.start">Start Now</a>
+            <a href="#features" class="btn btn-ghost" data-i18n="hero.explore">Explore Features</a>
+          </div>
+
+          <ul class="hero-stats">
+            <li><strong data-i18n="hero.stat1.title">Flexible</strong><span data-i18n="hero.stat1.text">Local pricing</span></li>
+            <li><strong data-i18n="hero.stat2.title">All-in-one</strong><span data-i18n="hero.stat2.text">Editing → Marketing</span></li>
+            <li><strong data-i18n="hero.stat3.title">Custom</strong><span data-i18n="hero.stat3.text">By level &amp; industry</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-right">
+          <div class="mockup">
+            <div class="screen">
+              <div class="screen-header">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="screen-body">
+                <div class="card small" data-i18n="hero.mockup.video">Video Edit · 1080p</div>
+                <div class="card medium" data-i18n="hero.mockup.social">Social Plan · 12 posts</div>
+                <div class="card large" data-i18n="hero.mockup.marketing">Marketing Audit</div>
+              </div>
+            </div>
+            <div class="glow"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY -->
+    <section id="why" class="section why">
+      <div class="container">
+        <h2 class="section-title" data-i18n="why.title">Why Choose Khidmah?</h2>
+        <p class="section-lead" data-i18n="why.lead">Whether you’re a beginner creator or an established brand, Khidmah adapts to your needs. We offer services at flexible prices, customized to your industry, business size, and local market.</p>
+
+        <div class="why-grid">
+          <div class="why-card">
+            <h3 data-i18n="why.card1.title">Localized Pricing</h3>
+            <p data-i18n="why.card1.text">Prices set per country and segment to be accessible for creators and SMEs.</p>
+          </div>
+          <div class="why-card">
+            <h3 data-i18n="why.card2.title">Tailored Plans</h3>
+            <p data-i18n="why.card2.text">Plans adapt to skill level — beginner, intermediate, advanced — and business size.</p>
+          </div>
+          <div class="why-card">
+            <h3 data-i18n="why.card3.title">Single Workspace</h3>
+            <p data-i18n="why.card3.text">All services in one place: edit, design, publish, promote.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features" class="section features">
+      <div class="container">
+        <h2 class="section-title" data-i18n="features.title">Features</h2>
+        <p class="section-lead" data-i18n="features.lead">Choose the services you need. Everything customizable and delivered online.</p>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon">🎥</div>
+            <h3 data-i18n="features.video.title">Video Editing</h3>
+            <p data-i18n="features.video.text">Professional editing that matches your style and vision — from quick cuts to cinematic productions.</p>
+            <a class="link-more" href="#contact" data-i18n="features.video.link">Get a quote →</a>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">📱</div>
+            <h3 data-i18n="features.social.title">Social Media Management</h3>
+            <p data-i18n="features.social.text">We plan, post, and analyze your content to help you grow and engage your audience.</p>
+            <a class="link-more" href="#contact" data-i18n="features.social.link">See plans →</a>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">🎨</div>
+            <h3 data-i18n="features.design.title">Design</h3>
+            <p data-i18n="features.design.text">Creative visuals, logos, and branding to give your content or business a professional identity.</p>
+            <a class="link-more" href="#contact" data-i18n="features.design.link">Design package →</a>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">📢</div>
+            <h3 data-i18n="features.marketing.title">Marketing</h3>
+            <p data-i18n="features.marketing.text">From ad campaigns to SEO, Khidmah helps your brand reach the right audience effectively.</p>
+            <a class="link-more" href="#contact" data-i18n="features.marketing.link">Start campaign →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section id="how" class="section how">
+      <div class="container">
+        <h2 class="section-title" data-i18n="how.title">How It Works</h2>
+
+        <ol class="steps">
+          <li class="step">
+            <div class="step-badge">1</div>
+            <div class="step-body">
+              <h4 data-i18n="how.step1.title">Choose Your Service</h4>
+              <p data-i18n="how.step1.text">Pick the service you need and your level.</p>
+            </div>
+          </li>
+          <li class="step">
+            <div class="step-badge">2</div>
+            <div class="step-body">
+              <h4 data-i18n="how.step2.title">Fill Out a Simple Form</h4>
+              <p data-i18n="how.step2.text">Brand name, colors, logo, goals — short form so we can start fast.</p>
+            </div>
+          </li>
+          <li class="step">
+            <div class="step-badge">3</div>
+            <div class="step-body">
+              <h4 data-i18n="how.step3.title">Get a Tailored Price &amp; Plan</h4>
+              <p data-i18n="how.step3.text">Automated estimate + human review for accuracy.</p>
+            </div>
+          </li>
+          <li class="step">
+            <div class="step-badge">4</div>
+            <div class="step-body">
+              <h4 data-i18n="how.step4.title">Receive Your Service Online</h4>
+              <p data-i18n="how.step4.text">Delivery via platform with revisions and follow-up support.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- WHO WE SERVE -->
+    <section id="who" class="section who">
+      <div class="container">
+        <h2 class="section-title" data-i18n="who.title">Who We Serve</h2>
+
+        <div class="who-grid">
+          <div class="who-card">
+            <h3 data-i18n="who.creators.title">Creators</h3>
+            <p data-i18n="who.creators.text">Beginner • Intermediate • Advanced — packages for every stage.</p>
+          </div>
+          <div class="who-card">
+            <h3 data-i18n="who.business.title">Businesses</h3>
+            <p data-i18n="who.business.text">Startup • Medium • Established — scalable plans for growth.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" class="section testimonials">
+      <div class="container">
+        <h2 class="section-title" data-i18n="testimonials.title">Testimonials</h2>
+
+        <div class="testimonials-grid">
+          <blockquote class="testimonial-card">
+            <p data-i18n="testimonials.card1.text">“Khidmah helped me focus on creating while they handled editing and posting. Growth was immediate.”</p>
+            <cite data-i18n="testimonials.card1.author">— Content Creator</cite>
+          </blockquote>
+
+          <blockquote class="testimonial-card">
+            <p data-i18n="testimonials.card2.text">“Flexible pricing that fit our startup budget, and a clear plan tailored to our market.”</p>
+            <cite data-i18n="testimonials.card2.author">— Startup Founder</cite>
+          </blockquote>
+
+          <blockquote class="testimonial-card">
+            <p data-i18n="testimonials.card3.text">“Professional design and consistent social media strategy boosted our brand presence.”</p>
+            <cite data-i18n="testimonials.card3.author">— Marketing Manager</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT / CTA -->
+    <section id="contact" class="section contact">
+      <div class="container contact-grid">
+        <div class="contact-left">
+          <h2 class="section-title" data-i18n="contact.title">Ready to Grow with Khidmah?</h2>
+          <p class="section-lead" data-i18n="contact.lead">Tell us about your project and we’ll reply with a tailored plan.</p>
+
+          <div class="contact-quick">
+            <a class="btn btn-primary" href="mailto:hello@khidmah.app" data-i18n="contact.email">Email Us</a>
+            <a class="btn btn-ghost" href="#how" data-i18n="contact.how">How It Works</a>
+          </div>
+        </div>
+
+        <form class="contact-form" action="#" method="POST" aria-label="Contact form">
+          <div class="form-row">
+            <label for="name" data-i18n="contact.form.name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" required data-i18n="contact.form.namePlaceholder"/>
+          </div>
+
+          <div class="form-row">
+            <label for="email" data-i18n="contact.form.email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required data-i18n="contact.form.emailPlaceholder"/>
+          </div>
+
+          <div class="form-row">
+            <label for="service" data-i18n="contact.form.service">Service</label>
+            <select id="service" name="service">
+              <option data-i18n="contact.form.option.video">Video Editing</option>
+              <option data-i18n="contact.form.option.social">Social Media Management</option>
+              <option data-i18n="contact.form.option.design">Design</option>
+              <option data-i18n="contact.form.option.marketing">Marketing</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label for="message" data-i18n="contact.form.message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell us briefly about your goals..." data-i18n="contact.form.messagePlaceholder"></textarea>
+          </div>
+
+                    <div class="form-row">
+            <label for="phone" data-i18n="phoneLabel">Phone number</label>
+            <input type="tel" id="phone" name="phone" placeholder="+20 10 1234 5678" required>
+          </div>
+
+          <div class="form-row form-actions">
+            <button type="submit" class="btn btn-primary" data-i18n="contact.form.send">Send Request</button>
+            <button type="reset" class="btn btn-ghost" data-i18n="contact.form.reset">Reset</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div data-i18n="footer.copy">© <span id="year"></span> Khidmah. All rights reserved.</div>
+      <div class="footer-links">
+        <a href="#privacy" data-i18n="footer.privacy">Privacy</a>
+        <a href="#terms" data-i18n="footer.terms">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // nav toggle
+    const toggle = document.querySelector('.nav-toggle');
+    const nav = document.querySelector('.nav');
+    if(toggle && nav){
+      toggle.addEventListener('click', ()=>{
+        const expanded = toggle.getAttribute('aria-expanded') === 'true';
+        toggle.setAttribute('aria-expanded', String(!expanded));
+        nav.classList.toggle('open');
+      });
+    }
+
+    // language toggle
+    const langBtn = document.getElementById('lang-toggle');
+    langBtn.addEventListener('click', ()=>{
+      const html = document.documentElement;
+      const body = document.body;
+      if(body.classList.contains('lang-en')){
+        body.classList.remove('lang-en');
+        body.classList.add('lang-ar');
+        html.setAttribute('lang','ar');
+        html.setAttribute('dir','rtl');
+        langBtn.querySelector('span').textContent = 'EN';
+      } else {
+        body.classList.remove('lang-ar');
+        body.classList.add('lang-en');
+        html.setAttribute('lang','en');
+        html.setAttribute('dir','ltr');
+        langBtn.querySelector('span').textContent = 'AR';
+      }
+    });
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
